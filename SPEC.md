@@ -8,13 +8,13 @@ student's average and letter grade. Synthetic data only.
 `marks.csv` with header `student_id,name,quiz,midterm,assignment,final`.
 Each mark is a number from 0 to 100.
 
-## Output
-One line per student, in file order:
-
-    S001  Ahmed Hassan      avg  91.2  grade A
-
-If a student has a problem mark, a note is added to the end of the line, for
-example `(1 missing)` or `(1 invalid)`. Exit code is 0 on success, 1 on error.
+## Output and grading
+For each valid student record, print the student ID, name, average (rounded to two decimal places), and letter grade. Calculate the average as the arithmetic mean of the four assessment marks. Use these grade bands:
+- A: average >= 90
+- B: average >= 80 and < 90
+- C: average >= 70 and < 80
+- D: average >= 60 and < 70
+- F: average < 60
 
 ## Grade bands (average, not rounded)
 | Average | Grade |

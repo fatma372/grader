@@ -31,8 +31,7 @@ For each valid student record, print the student ID, name, average (rounded to t
 2. **Missing mark** (blank cell): leave it out of the average, average the
    remaining marks, and add `(1 missing)` to the line. If all marks are
    missing, print `avg  n/a  grade n/a`.
-3. **Mark above 100** (also below 0 or not a number): treat it as invalid, leave
-   it out of the average and add `(1 invalid)`. Never clamp it to 100.
+3. **Mark above 100** (also below 0 or not a number): treat it as invalid, add `(invalid grades)`. Never clamp it to 100 or deal with it.
 
 ## Checks (the script works if all five pass)
 1. `python grader.py marks.csv` prints 10 lines, one per student.
